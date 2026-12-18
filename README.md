@@ -6,7 +6,7 @@
 
 <p align="center">Import vouchers and opening balances directly from AccountGST into TallyPrime.</p>
 
-<p align="center"><strong>Version 3.0</strong> · Tested on TallyPrime 7.2</p>
+<p align="center"><strong>Version 3.1</strong> · Tested on TallyPrime 7.2</p>
 
 <p align="center">
   <a href="https://github.com/gridsonlab/tallyimport/releases/latest/download/AccountGSTImport.tcp"><img src="https://img.shields.io/badge/Download%20AccountGST%20Import-18783D?style=for-the-badge" height="40" alt="Download AccountGST Import"></a>
