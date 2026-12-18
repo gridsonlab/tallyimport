@@ -1,17 +1,36 @@
-# AccountGST Import
+<p align="center">
+  <img src="https://accountgst.com/assets/accountgst-logo.png" width="64" alt="AccountGST">
+</p>
 
-AccountGST Import synchronizes vouchers and opening balances from AccountGST into TallyPrime.
+<h1 align="center">AccountGST Import for TallyPrime</h1>
 
-## Download and install
+<p align="center">Import vouchers and opening balances directly from AccountGST into TallyPrime.</p>
 
-The first public release is planned as **3.0**. The [latest release](https://github.com/gridsonlab/tallyimport/releases/latest) shows the current released version and its downloads once available.
+<p align="center"><strong>Version 3.0</strong> · Tested on TallyPrime 7.2</p>
 
-1. Download `AccountGSTImport.tcp` from the release assets. Compare its SHA-256 with the release notes.
-2. Save the file in a Windows folder you can access. In TallyPrime, open **F1 Help → TDLs & Add-ons → F4 Manage Local TDLs** and enable the file for loading on startup.
-3. Open **AccountGST** from the Gateway and configure the selected company.
+<p align="center"><strong>Download coming soon</strong><br>Return to this page to download AccountGSTImport.tcp when version 3.0 is released.</p>
 
-The package is one TCP. The product has been tested on TallyPrime 7.2. Check the release notes for the scope verified for each release.
+<!--
+<p align="center">
+  <a href="https://github.com/gridsonlab/tallyimport/releases/latest/download/AccountGSTImport.tcp"><img src="https://img.shields.io/badge/Download%20AccountGST%20Import-18783D?style=for-the-badge" height="40" alt="Download AccountGST Import"></a>
+  <br><a href="https://github.com/gridsonlab/tallyimport/releases/latest">Release notes and file verification</a>
+</p>
+-->
 
-## Update or roll back
+## Install in TallyPrime
 
-Choose **AccountGST → Update Latest Version**. When a newer release is available, TallyPrime can open the release page in your browser. Close TallyPrime, back up your existing TCP, and replace the file at its current path while keeping the name `AccountGSTImport.tcp`. Restart TallyPrime and check the version. To roll back, close TallyPrime and restore the backup to that same path.
+1. Save `AccountGSTImport.tcp` in a folder where you can keep it. No installer is required.
+2. In TallyPrime, press **Ctrl+Alt+T** to open TDL Management, then **F4 (Manage Local TDLs)**.
+3. Set **Load selected TDL files on startup** to **Yes**. Choose **Select from Drive**, select the TCP and save.
+4. Open your company. Go to **Gateway of Tally → AccountGST → Company Configuration** to finish setup.
+
+## Check for updates
+
+AccountGST checks for updates the first time you open it after starting TallyPrime. To check again, select **AccountGST → Check for Update**.
+
+<details>
+<summary>How to replace or restore the file</summary>
+
+Verify the download using the release notes. Close TallyPrime and back up your current TCP. Replace it in the same folder with the same filename, then restart TallyPrime and check the version. To restore the previous version, close TallyPrime and restore the backup to the same folder.
+
+</details>
